@@ -138,7 +138,7 @@ export default function EstimatesPage(): React.JSX.Element {
         }));
       }
     }
-  };
+  }; 
 
   const handleCancel = (): void => {
     setShowForm(false);
